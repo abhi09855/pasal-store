@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shop everyday essentials and local favorites at Pasal.">
+  <title>Pasal - Online Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Free delivery over Rs 2,500 · 7-day easy returns</div>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="Pasal home">pasal<span>.</span></a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#categories">Categories</a>
+        <a href="#products">New arrivals</a>
+        <a href="#ordersSection">My orders</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="search" type="search" placeholder="Search products" aria-label="Search products">
+        </label>
+        <button id="wishlistButton" class="icon-button" type="button" aria-label="Wishlist">♡</button>
+        <button id="accountButton" class="account-button" type="button">Sign in</button>
+        <button id="cartButton" class="cart-button" type="button">Cart <span id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="eyebrow">Seasonal edit · 2026</p>
+        <h1 id="heroTitle">Good finds for every day.</h1>
+        <p class="hero-text">Thoughtful essentials, fresh arrivals and local favorites delivered to your door.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#products">Shop new arrivals</a>
+          <a class="button secondary" href="#categories">Browse categories</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=85" alt="Modern clothing store interior">
+        <div class="hero-note"><strong>Free delivery</strong><span>On orders over Rs 2,500</span></div>
+      </div>
+    </section>
+
+    <section class="wrap category-section" id="categories" aria-labelledby="categoryTitle">
+      <div class="section-heading">
+        <div><p class="eyebrow">Explore</p><h2 id="categoryTitle">Shop by category</h2></div>
+      </div>
+      <div class="category-grid">
+        <button class="category-card" type="button" data-category="Fashion"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80" alt="Fashion"><span>Fashion</span></button>
+        <button class="category-card" type="button" data-category="Electronics"><img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=600&q=80" alt="Electronics"><span>Electronics</span></button>
+        <button class="category-card" type="button" data-category="Home"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80" alt="Home"><span>Home</span></button>
+        <button class="category-card" type="button" data-category="Beauty"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=80" alt="Beauty"><span>Beauty</span></button>
+      </div>
+    </section>
+
+    <section class="wrap products-section" id="products" aria-labelledby="productTitle">
+      <div class="section-heading product-heading">
+        <div><p class="eyebrow">Curated for you</p><h2 id="productTitle">Popular this week</h2></div>
+        <div class="product-tools">
+          <select id="categoryFilter" aria-label="Filter by category">
+            <option value="All">All categories</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Home">Home</option>
+            <option value="Beauty">Beauty</option>
+          </select>
+          <select id="sortProducts" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="rating">Top rated</option>
+          </select>
+        </div>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section class="wrap sale-band">
+      <div><p class="eyebrow">Member offer</p><h2>Take 15% off your first order</h2></div>
+      <button id="useOffer" class="button light" type="button">Get code PASAL15</button>
+    </section>
+
+    <section class="wrap orders-section" id="ordersSection" aria-labelledby="ordersTitle">
+      <div class="section-heading"><div><p class="eyebrow">Your account</p><h2 id="ordersTitle">Recent orders</h2></div></div>
+      <div id="ordersList" class="orders-list"><p class="muted">Sign in and place an order to see it here.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid wrap">
+      <div><a class="brand footer-brand" href="#top">pasal<span>.</span></a><p>Everyday goods, carefully selected.</p></div>
+      <div><h3>Shop</h3><a href="#categories">Categories</a><a href="#products">New arrivals</a><a href="#ordersSection">My orders</a></div>
+      <div><h3>Help</h3><a href="#">Contact us</a><a href="#">Delivery</a><a href="#">Returns</a></div>
+      <div><h3>Follow</h3><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TikTok</a></div>
+    </div>
+    <div class="footer-bottom wrap"><span>© 2026 Pasal</span><span>Privacy · Terms</span></div>
+  </footer>
+
+  <div id="overlay" class="overlay" hidden></div>
+
+  <aside id="cartDrawer" class="drawer" aria-hidden="true" aria-label="Shopping cart">
+    <div class="drawer-header"><h2>Your cart</h2><button class="close-button" type="button" data-close="cartDrawer" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="drawer-body"></div>
+    <div class="drawer-footer">
+      <div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">Rs 0</strong></div>
+      <button id="checkoutButton" class="button primary full" type="button">Continue to checkout</button>
+    </div>
+  </aside>
+
+  <dialog id="authDialog" class="modal">
+    <button class="close-button modal-close" type="button" data-close="authDialog" aria-label="Close">×</button>
+    <div id="authContent"></div>
+  </dialog>
+
+  <dialog id="checkoutDialog" class="modal wide">
+    <button class="close-button modal-close" type="button" data-close="checkoutDialog" aria-label="Close">×</button>
+    <div id="checkoutContent"></div>
+  </dialog>
+
+  <dialog id="productDialog" class="modal wide">
+    <button class="close-button modal-close" type="button" data-close="productDialog" aria-label="Close">×</button>
+    <div id="productContent"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

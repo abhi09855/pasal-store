@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pasal Admin</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+  <aside class="admin-sidebar">
+    <a class="brand admin-brand" href="/pasal.html">pasal<span>.</span></a>
+    <nav class="admin-nav">
+      <button class="active" type="button" data-admin-view="dashboard">Dashboard</button>
+      <button type="button" data-admin-view="products">Products</button>
+      <button type="button" data-admin-view="orders">Orders</button>
+      <button type="button" data-admin-view="users">Users</button>
+    </nav>
+  </aside>
+
+  <main class="admin-main">
+    <header class="admin-header">
+      <div><p class="eyebrow">Administration</p><h1 id="adminTitle">Dashboard</h1></div>
+      <button id="adminLogout" class="button secondary" type="button">Log out</button>
+    </header>
+
+    <section id="adminContent"></section>
+  </main>
+
+  <dialog id="productEditor" class="modal">
+    <button class="close-button modal-close" type="button" id="closeProductEditor" aria-label="Close">×</button>
+    <p class="eyebrow">Product management</p>
+    <h2 id="productEditorTitle">Add product</h2>
+    <form id="productForm" class="form-stack">
+      <input name="id" type="hidden">
+      <label>Product name<input name="name" required></label>
+      <label>Description<textarea name="description" rows="3"></textarea></label>
+      <label>Category<select name="categoryId" id="productCategory"></select></label>
+      <div class="admin-form-row">
+        <label>Price (Rs)<input name="price" type="number" min="0" required></label>
+        <label>Stock<input name="stock" type="number" min="0" required></label>
+      </div>
+      <label>Image URL<input name="imageUrl" type="url" placeholder="https://..."></label>
+      <button class="button primary full" type="submit">Save product</button>
+    </form>
+  </dialog>
+
+  <dialog id="adminLogin" class="modal">
+    <div><p class="eyebrow">Secure area</p><h2>Admin login</h2>
+      <form id="adminLoginForm" class="form-stack">
+        <label>Email address<input name="email" type="email" required></label>
+        <label>Password<input name="password" type="password" required></label>
+        <button class="button primary full" type="submit">Sign in</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="admin.js"></script>
+</body>
+</html>
